@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>隨便吃小吃</name>
+    <Placemark>
+      <name>焼肉・冷麺 李朝園</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.5787396,35.7039127,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

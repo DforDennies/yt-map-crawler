@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>喝的</name>
+    <Placemark>
+      <name>ONCA COFFEE (オンカコーヒー) ミーナ天神店</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3955447,33.593412,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>まじめなとけいや かめ吉 心斎橋店</name>
+      <description>日本四大神殿錶行全攻略 中野百老匯探店低價挖寶勞力士心得經驗</description>
+      <Point>
+        <coordinates>135.4990172,34.672928,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MOMOTARO JEANS KYOTO</name>
+      <description>MOMOTARO JEANS 24年品牌全新進化 京都店探店&amp;全系列新單品解說</description>
+      <Point>
+        <coordinates>135.773928,35.0061078,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>PORTER OMOTESANDO</name>
+      <description>PORTER YOSHIDA吉田包全支線解說攻略 表參道旗艦店探店</description>
+      <Point>
+        <coordinates>139.7064351,35.6660102,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>買衣服</name>
+    <Placemark>
+      <name>CHARCOAL*GREEN Osaka(銀飾)</name>
+      <Point>
+        <coordinates>139.7090141,35.6721956,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BONBON渋谷店</name>
+      <Point>
+        <coordinates>139.6941023,35.6646226,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SEVEN BY SEVEN Flagship store</name>
+      <Point>
+        <coordinates>139.6849757,35.6707631,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS JAPAN</name>
+      <Point>
+        <coordinates>139.704028,35.6903552,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS Plus Harajuku Store</name>
+      <Point>
+        <coordinates>139.7079074,35.6713425,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>RAGTAG</name>
+      <Point>
+        <coordinates>139.7052181,35.6657568,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>kindal harajuku cat street second hand store</name>
+      <Point>
+        <coordinates>139.7060758,35.6668005,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BRING 原宿店</name>
+      <description>銀飾</description>
+      <Point>
+        <coordinates>139.7084719,35.6696246,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>エイチ ビューティー＆ユース</name>
+      <Point>
+        <coordinates>139.7146551,35.6648495,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>visvim</name>
+      <Point>
+        <coordinates>139.7068131,35.6674442,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Snow Peak Omotesando</name>
+      <Point>
+        <coordinates>139.7059739,35.6675904,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Paraboot</name>
+      <Point>
+        <coordinates>139.7149913,35.6607028,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>STUSSY Harajuku Chapter</name>
+      <Point>
+        <coordinates>139.7073839,35.6696785,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FREAK ' S STORE Rumineesutoshinjukuwimenzuten</name>
+      <Point>
+        <coordinates>139.7010431,35.6915815,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS 新宿</name>
+      <Point>
+        <coordinates>139.7009948,35.6918616,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BILLY'S ENT 新宿店</name>
+      <Point>
+        <coordinates>139.7029822,35.6905804,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>伊勢丹 新宿店</name>
+      <Point>
+        <coordinates>139.7046466,35.691574,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>2nd Street Daikanyama</name>
+      <Point>
+        <coordinates>139.702955,35.6481736,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>WAREHOUSE DENIM TOKYO</name>
+      <Point>
+        <coordinates>139.7065807,35.6486898,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LE LABO 代官山店</name>
+      <Point>
+        <coordinates>139.7029106,35.6474848,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Nanamica Daikanyama</name>
+      <Point>
+        <coordinates>139.7010538,35.6486989,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JieDa(簡約乾淨)</name>
+      <Point>
+        <coordinates>139.6982516,35.6474699,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1LDK nakameguro(簡約乾淨美式復古)</name>
+      <Point>
+        <coordinates>139.7002924,35.6459418,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Nigel Cabourn</name>
+      <Point>
+        <coordinates>139.6979496,35.6467783,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Visvim</name>
+      <Point>
+        <coordinates>139.6973895,35.6463236,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>池袋PARCO 本館</name>
+      <Point>
+        <coordinates>139.7123825,35.7307836,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LOFTMAN TOKYO</name>
+      <Point>
+        <coordinates>139.6820887,35.6698114,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CIOTA TOKYO(高級面料)</name>
+      <Point>
+        <coordinates>139.6852718,35.6705464,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS JAPAN 澀谷</name>
+      <Point>
+        <coordinates>139.7002387,35.6577062,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS 原宿</name>
+      <Point>
+        <coordinates>139.7076445,35.6711791,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Graphpaper TOKYO</name>
+      <Point>
+        <coordinates>139.6932314,35.6812505,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BRIEFING Shinjukuten</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6993348,35.6888001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ビームス プラス 原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7059943,35.6711818,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>NANGA SHOP HARAJUKU</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7013733,35.6658099,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>PRO-Keds Harajuku store</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7028104,35.6653501,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HUMAN MADE OFFLINE STORE</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7117,35.6724419,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JOURNAL STANDARD FURNITURE NEWoMan新宿店</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6992523,35.6887417,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>IENA EDIFICE LA BOUCLE (NEWoMan新宿店)</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7000164,35.6885786,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>サロモンストア 東京 渋谷</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7006336,35.6651514,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BAPE®︎ THINK</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7078709,35.6714303,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>新宿割烹 中嶋</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7014264,35.6902067,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>atmos Shinjuku</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6981823,35.688056,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Goldwin Harajuku (ゴールドウイン ハラジュク)</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.6900607,35.6876229,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>亞瑟士 原宿旗艦店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7054066,35.6706904,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ms.SeeP EYEVAN ニュウマン新宿</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6992604,35.6887978,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ARC'TERYX アークテリクス 原宿ブランドストア</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7043105,35.6667574,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hummingbirds'hill shop</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7090529,35.6719437,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>東急プラザ原宿「ハラカド」</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7021216,35.6683407,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SUPER a MARKET Shinjuku</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6995266,35.6886298,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ヒステリックグラマー 渋谷</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7028104,35.6653501,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>迴轉壽司 Toriton 北八條光星店</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.235844,43.1091028,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BILLY'S ENT 渋谷店</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.6996333,35.6646262,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Furugiya JAM Sapporoten</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>New Balance NEWoMan新宿店</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6992556,35.6888997,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>サッポロファクトリー</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.3595812,43.0645615,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JOURNAL STANDARD 表参道</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.700008,35.6656241,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Snow Peak LUMINE Shinjuku</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6980041,35.6891838,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UNDEFEATED SHIBUYA</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7004746,35.6642225,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>迴轉壽司 Toriton 北八條光星店</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.3173089,43.0588468,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>PORTER STAND 新宿</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6963133,35.6917495,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>AMORE Gentleman</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.704568,35.6652165,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Warehouse</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.3394554,43.0571902,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BASO 表参道</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7024328,35.6670267,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ブルーブルー札幌 (BLUE BLUE SAPPORO)</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lazy Hazy Planet Shinjuku</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6985751,35.6913058,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>RAGTAG 原宿店</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7026432,35.6657611,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>South2 West8</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.3394554,43.0571902,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>札幌二条市場 大磯 本店</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 好店收藏版（下集）</description>
+      <Point>
+        <coordinates>141.3562886,43.0586156,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bshop 新宿ルミネ店</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6979432,35.6892011,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE GREAT BURGER</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7021131,35.666222,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>417 EDIFICE ルミネエスト新宿店</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6985167,35.6914264,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>リーバイス®ストア 原宿フラッグシップストア</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.6985187,35.6650265,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Barbour原宿catstreet店</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7008395,35.6650222,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>北菓樓 札幌本館</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Stussy</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3514669,43.0578219,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>沾麵 五之神製作所</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7012867,35.6873553,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>STUDIOUS MENS 新宿</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6975522,35.6912535,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>オニツカタイガー ルミネエスト新宿2</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6985388,35.6907892,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BILLY ' S ENT Sapporoten</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>NEPENTHES TOKYO</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.705057,35.6644394,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>White atelier BY CONVERSE 原宿 (ホワイトアトリエバイコンバース 原宿)</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7012953,35.6654161,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HUMAN MADE SAPPORO</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UNITED ARROWS SHINJUKU</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6973734,35.6892105,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FREAK'S STORE MEN'S  ANDY FREAK'S STORE</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6984682,35.6915945,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>G.B.Gafas SHIBUYA</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7004341,35.6646405,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS札幌店</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>白山眼鏡店 WALLS渋谷</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.703175,35.66492,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Journal Standard Sapporo</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3428119,43.0590305,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>master-piece SHINJUKU Lumine 2 3F</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6998467,35.6894599,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Schott Grand Store Tokyo</name>
+      <description>百年皮衣品牌Schott 澀谷探店！解說定番單品&amp;男生穿搭攻略</description>
+      <Point>
+        <coordinates>139.7002715,35.6648456,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kapital</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MIZUNO SPORTSTYLE LUMINE EST SHINJUKU POP-UP</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6985606,35.691415,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Steak Max Shinjuku Chuo-dōri Branch</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.700858,35.69074,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Studio D'artisan Tokyo</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7049565,35.6666273,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>COMME des GARCONS</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>135.2345124,39.2398953,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>PORTER 表參道店</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7041445,35.6660058,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Soup Curry Treasure</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3410818,43.0638822,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UNITED ARROWS SAPPORO</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3428548,43.0590314,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TOMORROWLAND (Shinjuku LUMINE1)</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6969743,35.6891653,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JOURNAL STANDARD</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6989475,35.6894879,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CDG</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7070039,35.6672595,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BAO BAO ISSEY MIYAKE</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.3506064,43.0590319,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>COMME des GARCONS</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.4096004,33.5926644,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>F.I.L. OMOTESANDO</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7061085,35.666807,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Potr Sapporo</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（中集）</description>
+      <Point>
+        <coordinates>141.353914,43.0587009,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ALSO MOONSTAR</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.3962446,33.5790599,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FREAK'S STORE</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3515436,43.0680995,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>麵散</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7025075,35.6665054,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Eel eight</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.3980757,33.5893396,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE TEISYOKU SHOP</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7024337,35.6661478,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Carhartt</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3489406,43.0681382,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>F.I.L. FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.3855868,33.5841518,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JOURNAL STANDARD</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3498482,43.0681393,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SOPH.FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.3968691,33.5834326,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Descendant Tokyo</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7008593,35.6677558,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MoMA Design Store 表參道</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7019121,35.6674069,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>迴轉壽司 根室花丸 JR Tower Stellar Place店</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3126639,43.060676,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tempura Hirao Tenjin ACROS Fukuoka</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.3999544,33.5910506,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SORA Sapporosuterapureisuten</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3449364,43.0679,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ミリタリーセレクトショップWIP</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.3984257,33.5784406,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bshop 札幌ステラプレイス店</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3485284,43.0680929,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Gramicci Harajuku | グラミチ原宿</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7048474,35.6667084,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maison (MY) Labo.</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 最終篇（4）</description>
+      <Point>
+        <coordinates>130.3883952,33.5841369,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Onitsuka Tiger Omotesando Yellow Concept</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7062663,35.6674233,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>hakata gomasabaya</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 大名篇（1）</description>
+      <Point>
+        <coordinates>130.3948948,33.587048,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>V.A.(ヴイエー)</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7038755,35.6677668,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>十勝豚丼 いっぴん 札幌車站店</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3130073,43.0607351,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The North Face</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3489917,43.0680388,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Smart clothing store fullcount</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 大名篇（1）</description>
+      <Point>
+        <coordinates>130.3951857,33.5858212,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>kolor Omotesando Hills</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7061439,35.6673195,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BAPE STORE® HARAJUKU</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.707873,35.667975,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Birkenstock</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3492235,43.0681096,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS SAPPORO STELLAR PLACE EAST</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3440875,43.0675688,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>まぐろ屋 幸太郎（炭太郎）</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 大名篇（1）</description>
+      <Point>
+        <coordinates>130.3896704,33.5919058,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>KAPITAL</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 大名篇（1）</description>
+      <Point>
+        <coordinates>130.3949835,33.5863748,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SOPH.</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3484787,43.0678999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maison Mihara Yasuhiro</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7060697,35.6673921,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Evisu Omotesando</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.707473,35.6682001,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>session福岡セレクトショップ</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 大名篇（1）</description>
+      <Point>
+        <coordinates>130.394607,33.5856254,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>atmos</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3490024,43.0680389,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MEDICOM TOY PLUS</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7053316,35.6676073,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HYSTERIC GLAMOUR</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3498482,43.0681393,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LHP 福岡</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 大名篇（1）</description>
+      <Point>
+        <coordinates>130.3972085,33.58694,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yakiniku Yamashofu Omotesando store</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7109451,35.6674043,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HUF STELLAR PLACE SAPPORO</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>135.2382284,39.2486035,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE GALLERY BOX FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 大名篇（1）</description>
+      <Point>
+        <coordinates>130.3895406,33.5842273,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JOHNBULL 札幌店 / ジョンブル サッポロ</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3484823,43.0678701,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MISTER HOLLYWOOD</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.709005,35.667523,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Nanadaime tora</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7111633,35.6670525,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BAPE STORE® FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3957474,33.5870645,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UNITED ARROWS green label relaxing sapporo stellar place</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3440454,43.067568,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>The Onitsuka Omotesando</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.707837,35.6680519,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>URBAN RESEARCH DOORS</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3497135,43.0679202,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>nanamica FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3942132,33.5876678,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Christopher Nemeth</name>
+      <description>東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.708843,35.6675678,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ナノ・ユニバース 札幌ステラプレイス</name>
+      <description>會員完整版 北海道札幌潮流逛街購物懶人包攻略路線 終極收藏版（上集）</description>
+      <Point>
+        <coordinates>141.3482899,43.0678408,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>atmos Sendagaya</name>
+      <description>試看版 原宿千駄谷潮流逛街購物攻略拾遺篇 路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7041068,35.6761003,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HUF FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3952276,33.5869358,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ralph Lauren Omotesando</name>
+      <description>東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（5）</description>
+      <Point>
+        <coordinates>139.7046292,35.6679939,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BERBERJIN YUHODO</name>
+      <description>東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（5）</description>
+      <Point>
+        <coordinates>139.7058239,35.6693649,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hysteric Glamour</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3949087,33.5871062,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chrome Hearts クロムハーツ</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.396067,33.5871719,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FULLCOUNT TOKYO SHOP</name>
+      <description>東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（5）</description>
+      <Point>
+        <coordinates>139.7056168,35.6698921,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Patagonia Shibuya, Tokyo</name>
+      <description>東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（5）</description>
+      <Point>
+        <coordinates>139.7010068,35.6652168,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>cherry</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3963958,33.5865236,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE REAL McCOY'S 福岡店</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3954789,33.5870489,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>EDWIN TOKYO HARAJUKU</name>
+      <description>東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（5）</description>
+      <Point>
+        <coordinates>139.7058861,35.669946,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HUMAN MADE FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3951835,33.5882642,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>吉祥寺プティット村</name>
+      <description>會員專屬完整版 東京吉祥寺美食&amp;潮流逛街購物懶人包攻略路線 終極收藏版</description>
+      <Point>
+        <coordinates>139.5721135,35.7046041,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UNBY GENERAL GOODS STORE TOKYO</name>
+      <description>東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（5）</description>
+      <Point>
+        <coordinates>139.7058144,35.6698658,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>白髭のシュークリーム工房 吉祥寺店</name>
+      <description>會員專屬完整版 東京吉祥寺美食&amp;潮流逛街購物懶人包攻略路線 終極收藏版</description>
+      <Point>
+        <coordinates>139.5775041,35.7028295,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HUMAN MADE HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7030503,35.6691639,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>L.L.Bean Flagship 吉祥寺店</name>
+      <description>會員專屬完整版 東京吉祥寺美食&amp;潮流逛街購物懶人包攻略路線 終極收藏版</description>
+      <Point>
+        <coordinates>139.5785742,35.7012527,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BILLY'S FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3972085,33.58694,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Daimyo Hete</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3955747,33.5871531,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>STUDIOUS TOKYO 表参道</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7067274,35.6691705,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Supreme</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.396067,33.5871719,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>GR8</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7026432,35.6692707,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Uptown Deluxe Fukuoka</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3945617,33.5865325,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>NOAH CLUBHOUSE</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7070343,35.6692208,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>井の頭自然文化園</name>
+      <description>會員專屬完整版 東京吉祥寺美食&amp;潮流逛街購物懶人包攻略路線 終極收藏版</description>
+      <Point>
+        <coordinates>139.5688819,35.7056954,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE NORTH FACE Fukuoka</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3951835,33.5882642,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Palace Skateboards</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3953459,33.5864249,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>GOOD EDITION 原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7064339,35.6696218,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>atmos BLUE Omotesando（アトモスブルー 表参道店）</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7038398,35.6683037,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HOODS 福岡</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3957474,33.5870645,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>thisisneverthat Tokyo Flagship Store</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7049622,35.6696161,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#FR2 FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3963958,33.5865236,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FIRST ARROW'S</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7038171,35.6687033,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Arc'teryx</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（2）</description>
+      <Point>
+        <coordinates>130.3938394,33.5884407,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Stüssy Harajuku Chapter</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7049622,35.6696161,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BRAIN DEAD STUDIOS</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7015842,35.6685124,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>JOURNAL STANDARD Fukuoka Store</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3959751,33.590874,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>三鷹の森ジブリ美術館</name>
+      <description>會員專屬完整版 東京吉祥寺美食&amp;潮流逛街購物懶人包攻略路線 終極收藏版</description>
+      <Point>
+        <coordinates>139.5688819,35.7056954,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAUTY&amp;YOUTH UNITED ARROWS FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.398707,33.5889479,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Goro's</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7037596,35.6682967,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Royal Flash</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3980802,33.5896776,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>A.P.C. HARAJUKU UNDERGROUND - TAX FREE</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7062855,35.6697562,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE NORTH FACE/NEUTRALWORKS. (ザ・ノース・フェイス / ニュートラルワークス. ) 吉祥寺</name>
+      <description>會員專屬完整版 東京吉祥寺美食&amp;潮流逛街購物懶人包攻略路線 終極收藏版</description>
+      <Point>
+        <coordinates>139.578416,35.704911,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HOKA Harajuku</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7026993,35.6688102,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Unzen</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3964305,33.5902183,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>吉祥寺さとう</name>
+      <description>會員專屬完整版 東京吉祥寺美食&amp;潮流逛街購物懶人包攻略路線 終極收藏版</description>
+      <Point>
+        <coordinates>139.5791353,35.7037229,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Shin Shin</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3942697,33.5927497,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CONZ 原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7068899,35.6691673,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FREAK ' S STORE Fukuokaparukoten</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.398039,33.5908283,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>#FR2 HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7037155,35.6688716,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Loveless</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.398611,33.5894877,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kinetics</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7040957,35.6692218,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>N.HOOLYWOOD福岡</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3944446,33.591301,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>RAMIDUS TOKYO STORE</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7064479,35.6698804,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kumada</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7054158,35.6698328,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>KEBOZ 福岡PARCO店</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3984609,33.5907356,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>RIVERSIDE CLUB</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.6886013,35.6503636,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>retaW store HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7042652,35.6686702,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>URBAN RESEARCH 福冈 Parco 商店</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.398352,33.5906209,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>吉祥寺さとう</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.577862,35.70403,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>スノーピーク ワン・フクオカ・ビルディング</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3992645,33.5909677,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ONE STYLE by.BRING プロペラ通り店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7065449,35.6698036,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>epulor</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.6951222,35.647038,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>and wander Fukuoka</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3944446,33.591301,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>テイスト アンド センス（Taste AND Sense）</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.6975321,35.645757,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>DE FRITES STAAN HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7062553,35.6684573,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BEAMS FUKUOKA</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3980298,33.590794,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LE LABO ル ラボ 原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7040908,35.6691451,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bshop 天神ONE FUKUOKA BLDG店</name>
+      <description>福岡潮流逛街購物攻略路線懶人包 好店收藏版 天神篇（1）</description>
+      <Point>
+        <coordinates>130.3967543,33.5912877,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Beyond Cool Tokyo</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7044945,35.6702502,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MOMOTARO JEANS Aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7079823,35.6637413,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>青山フラワーマーケット 南青山本店</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.7022509,35.6701062,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ZOCALO（ソカロ ）原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7048561,35.6705413,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>オプティカルテーラー クレイドル 青山店</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.710543,35.6620484,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MFC STORE HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7062784,35.6705506,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>都立井の頭恩賜公園</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.5720689,35.6937444,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LHP 裏原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7065449,35.6698058,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>IDOL</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.709896,35.6619114,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>EYEVAN 7285 TOKYO</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7116776,35.66113,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>AMAM DACOTAN</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7084809,35.6645449,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Carhartt WIP Store Tokyo Harajuku</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7045481,35.6695471,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1LDK aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7060785,35.6634817,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>根津美術館</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.7145188,35.6622568,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TOKYO 23</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7043387,35.6691492,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>三鷹の森ジブリ美術館</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.5678568,35.696238,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Supreme Harajuku</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7041235,35.6692311,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>nakameguro 燻製 apartment</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.6997251,35.6445837,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Eyevol Tokyo Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7087853,35.6614522,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>バルバッコア 青山本店</name>
+      <description>七夕：東京本地人情人節約會，穿搭、聖地、禮物全揭秘</description>
+      <Point>
+        <coordinates>139.7084943,35.6668587,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>GRANNY SMITH APPLE PIE &amp; COFFEE Aoyamaten</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7108897,35.6624634,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BILLY'S ENT 原宿店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7041694,35.669009,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>OLIVER PEOPLES AOYAMA</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7079997,35.6637373,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bloody Mary 原宿店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7073029,35.6704587,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Omotesando YAKINIKU Kintan</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7102449,35.6626263,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SNKRDUNK HARAJUKU（スニダン原宿店）</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7045713,35.6696293,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>sowhat vintage</name>
+      <description>Top10日潮帽子品牌盤點 潮流新手入門必衝</description>
+      <Point>
+        <coordinates>139.6691273,35.6604229,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SOU·SOU KYOTO Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7123171,35.6612564,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>NEIGHBORHOOD HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7040975,35.6692586,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Chrome Hearts</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7139813,35.6619188,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>atmos URAHARA</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7016987,35.6689281,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Rick Owens Tokyo</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7149267,35.6613424,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>atmos Harajuku アトモス ハラジュク</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7071079,35.6699612,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Red Wing Shoe Store Tokyo Aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7116799,35.6614108,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>KICKS LAB. - キックスラボ ピノ原宿店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7040164,35.6687705,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tady &amp; King</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7090782,35.672069,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Juan Bowl &amp; Tea Tokyo</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7107097,35.6649526,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CONVERSE TOKYO Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.714499,35.6629244,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>C30</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7078945,35.6709247,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TABAYA United Arrows</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.708777,35.6720271,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yohji Yamamoto Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7127915,35.6631874,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BlackEyePatch HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7056059,35.6701758,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>C.E</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7152368,35.6627804,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ビームス レコーズ</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7078101,35.6713064,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>diptyque Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7106679,35.6631058,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BerBerJin</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7082443,35.6712159,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>kolor Minami Aoyama Flagship Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7115362,35.6633006,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>bond EYEWEAR Harajuku</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.710785,35.672264,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Gentle Monster Aoyama Flagship store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7121458,35.6635507,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FAT HEAD SHOP</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7035912,35.6679969,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>WTAPS®︎ (W_Lab)</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7132116,35.6629265,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>フラットヘッド 神宮前店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7073642,35.6707358,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>sacai Aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7127073,35.6625597,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>A＋S</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6736671,35.6723984,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Napule</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7120167,35.6635999,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lewis Leathers Tokyo</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7081052,35.6719706,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>フランセ 表参道本店</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7095651,35.6637898,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>REDMAN.JINGUMAE</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7060531,35.6706711,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BAPEXCLUSIVE™️ AOYAMA</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7127073,35.6625597,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>〒150-0001 東京都渋谷区神宮前３丁目２６−１１ 原宿ＳＨビル 1f</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7056502,35.6712187,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>NEXUSⅦ.</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7084063,35.6718334,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Acne Studios Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7137732,35.6636917,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LE LABO Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7103345,35.6636369,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE H.W. DOG&amp;CO. ｜ 表参道 原宿 明治神宮前</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.708763,35.6720431,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>SOPH.TOKYO</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.711244,35.6723482,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UNDERCOVER Aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7123631,35.6632373,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ビームスT 原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7056043,35.6716416,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>COMME des GARÇONS Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7137222,35.6642222,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yanmo</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7111561,35.6637903,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>I'm donut? Omotesando</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7104542,35.6660502,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>クロムハーツ 原宿店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.708763,35.6720431,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>UNION TOKYO</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7080733,35.6733815,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>New Balance Harajuku</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7060075,35.6708167,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sweet Check</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7110487,35.6649004,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ビームスF／インターナショナルギャラリー ビームス</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7071483,35.6710901,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>LOVELESS AOYAMA</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7140807,35.6645575,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CURRY UP -HARAJUKU-</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7065744,35.6745644,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ISSEY MIYAKE Aoyama Store</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7129144,35.6646904,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CONVERSE STORE HARAJUKU (コンバースストア原宿)</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7035886,35.6707514,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>KANEKO GANKYO-TEN Aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.710634,35.6655775,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ビームス 原宿</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7059943,35.6711818,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tenhide</name>
+      <description>東京新宿潮流逛街購物攻略路線懶人包 BEAMS JAPAN&amp;伊勢丹男館 好店收藏版完結篇（3）</description>
+      <Point>
+        <coordinates>139.6972374,35.694701,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Blue Bottle Coffee Aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7123946,35.665514,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>FreshService headquarters</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7117,35.6724419,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Japanese Steak Bowl &amp; Beef Curry Nishi-Shinjuku branch</name>
+      <description>東京新宿潮流逛街購物攻略路線懶人包 BEAMS JAPAN&amp;伊勢丹男館 好店收藏版完結篇（3）</description>
+      <Point>
+        <coordinates>139.6885553,35.695125,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Vivienne Westwood 青山店</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7103686,35.6648543,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>伊勢丹新宿店 男士館</name>
+      <description>東京新宿潮流逛街購物攻略路線懶人包 BEAMS JAPAN&amp;伊勢丹男館 好店收藏版完結篇（3）</description>
+      <Point>
+        <coordinates>139.7021145,35.6924099,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Tom Wood Aoyama</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7137212,35.6649631,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ビームス 原宿 アネックス</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7068706,35.6709992,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>CITY TOKYO 青山</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.6931741,35.6648453,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>牛かつもと村 原宿店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7071918,35.6706329,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ル ラボ ニュウマン新宿</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6992604,35.6887978,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ROYAL FLASH 神宮前</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7000751,35.6643844,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>A.PRESSE</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7084783,35.670564,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Onitsuka Tiger 新宿南店</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6965752,35.6896308,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>THE NORTH FACE STANDARD (ザ・ノース・フェイス スタンダード)</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7041465,35.6668912,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>NUBIAN HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7021356,35.6717309,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>EYEVAN Tokyo Gallery</name>
+      <description>東京青山潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7139308,35.6612367,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>拉麵 風雲兒</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.6940644,35.6868386,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>古着屋JAM原宿店</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.703032,35.6673713,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>ユニクロ 原宿店</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.7035886,35.6707514,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>DESCENTE TOKYO</name>
+      <description>會員完整版 東京表參道潮流逛街購物攻略路線懶人包 好店收藏版（4）</description>
+      <Point>
+        <coordinates>139.7010144,35.664781,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Birkenstock</name>
+      <description>會員完整版 東京新宿潮流逛街購物攻略路線懶人包 好店收藏版（2）</description>
+      <Point>
+        <coordinates>139.7011871,35.6903973,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Brompton Tokyo</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（1）</description>
+      <Point>
+        <coordinates>139.712744,35.672526,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>HUF HARAJUKU</name>
+      <description>會員完整版 東京原宿潮流逛街購物攻略路線懶人包 好店收藏版（3）</description>
+      <Point>
+        <coordinates>139.7044686,35.6694647,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/screenshot*.png
+data/snapshot*.txt
+data/progress.json
+data/browser_resolved.json
+data/*.csv
